@@ -1,4 +1,4 @@
-# Futures Friction Kit
+<h1><img src="assets/logo.svg" alt="" height="40" align="top"> Futures Friction Kit</h1>
 
 Most AI tools are built to remove friction: a question goes in and an answer comes out. The Futures Friction Kit adds friction on purpose. It is a free knowledge kit that turns the AI assistant a media organisation already uses into a thinking partner for its innovation work, one that pauses before it answers. It draws on the foresight methodology of the Copenhagen Institute for Futures Studies (CIFS) and on other expert knowledge of media and technology. When someone brings it a plan or an idea, the assistant first helps them find the assumption about the future that the idea depends on, and then tests the idea against the different futures that could follow. It never says which future will arrive, and it leaves the ideas and the writing to the people whose decision it is.
 
@@ -56,6 +56,9 @@ installation-options/      the same kit, packaged
 graph/                     the kit drawn as a graph
 ├── graph.html             the interactive page: download it and open it in a browser
 └── graph.png              the still shown below
+
+assets/
+└── logo.svg               the kit's mark
 
 README.md                  this page
 LICENCE.txt                what you may do with the kit
