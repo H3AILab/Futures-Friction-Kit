@@ -53,11 +53,11 @@ installation-options/      the same kit, packaged
 │                                    which rebuilds the index of your organisation's files
 └── futures-friction-kit-lite.zip    in three files, for assistants that limit uploads
 
-graph/                     the kit drawn as a graph
-├── graph.html             the interactive page: download it and open it in a browser
-└── graph.png              the still shown below
+graph/
+└── graph.html             the kit drawn as a graph: download it and open it in a browser
 
 assets/
+├── graph.png              the still of the graph shown below
 └── logo.svg               the kit's mark
 
 README.md                  this page
@@ -66,7 +66,7 @@ LICENCE.txt                what you may do with the kit
 
 ### Explore the kit as a graph
 
-<img src="graph/graph.png" alt="The graph page: the kit drawn as a dot for every file and a line for every link, with a search field, a type filter, six views, and buttons to zoom and to pause the turning" align="right" width="46%">
+<img src="assets/graph.png" alt="The graph page: the kit drawn as a dot for every file and a line for every link, with a search field, a type filter, two views, and buttons to zoom and to pause the turning" align="right" width="46%">
 
 `graph.html`, in the `graph` folder, is the whole kit as one interactive graph: some 140 files, with every relationship between them drawn as a line. It shows how the kit is built, and it lets you read any file exactly as your assistant will read it, before you hand the kit over.
 
