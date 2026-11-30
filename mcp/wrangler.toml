@@ -1,3 +1,8 @@
 name = "futures-friction-kit"
 main = "worker.js"
 compatibility_date = "2026-11-01"
+
+[[rules]]  # graph.html is imported as text, the page a browser gets at the address
+type = "Text"
+globs = ["**/*.html"]
+fallthrough = true

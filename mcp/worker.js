@@ -10,6 +10,7 @@
 // both eras) and https://modelcontextprotocol.io/extensions/skills/overview. Check a change with
 // build/mcp_check.py, and with the official suite:  npx @modelcontextprotocol/conformance server --url <address>
 import DATA from "./skills.json";
+import GRAPH from "./graph.html"; // the kit drawn as a graph, shown to a browser that opens the address
 
 const VERSION = "2026-07-28";
 const LEGACY = ["2025-11-25", "2025-06-18", "2025-03-26"]; // newest first; a legacy client asking for another gets the first
@@ -162,8 +163,13 @@ const failed = (e, id) => {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    // with a KEY set, the address itself is the secret: anything else is not found
-    if (url.pathname !== (env.KEY ? `/${env.KEY}/mcp` : "/mcp")) return new Response("Not found\n", { status: 404 });
+    // the bare address is the endpoint, and /mcp stays an alias; with a KEY set, the address itself is the secret
+    const base = env.KEY ? `/${env.KEY}` : "", path = url.pathname.replace(/\/+$/, "");
+    if (path !== base && path !== `${base}/mcp`) return new Response("Not found\n", { status: 404 });
+    // a browser asking for a page gets the graph; an AI tool asks for JSON or an event stream, never HTML
+    if (request.method === "GET" && (request.headers.get("Accept") ?? "").includes("text/html")) {
+      return new Response(GRAPH, { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=300" } });
+    }
     // no stream to open (GET) and no session to end (DELETE), in either era
     if (request.method !== "POST") return new Response(null, { status: 405, headers: { Allow: "POST" } });
     const origin = request.headers.get("Origin"); // sent by browsers only; Claude and other clients call from their own servers
