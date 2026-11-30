@@ -57,11 +57,6 @@ graph/
 ├── graph.html             the kit drawn as a graph: download it and open it in a browser
 └── apache-licence.md      the licence of the viewer the page is built upon
 
-assets/
-├── logos.png              who made the kit, shown at the top
-├── graph.png              the still of the graph shown below
-└── logo.svg               the kit's mark
-
 README.md                  this page
 LICENCE.txt                what you may do with the kit
 ```
