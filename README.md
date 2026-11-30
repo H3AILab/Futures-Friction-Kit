@@ -53,6 +53,8 @@ installation-options/      the same kit, packaged
 │                                    which rebuilds the index of your organisation's files
 └── futures-friction-kit-lite.zip    in three files, for assistants that limit uploads
 
+mcp/                       the MCP server, which Cloudflare runs from this folder
+
 graph/
 ├── graph.html             the kit drawn as a graph: download it and open it in a browser
 └── apache-licence.md      the licence of the viewer the page is built upon
