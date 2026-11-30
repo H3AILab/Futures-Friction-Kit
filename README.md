@@ -2,7 +2,7 @@
 
 Most AI tools are built to remove friction: a question goes in and an answer comes out. The Futures Friction Kit adds friction on purpose. It is a free knowledge kit that turns the AI assistant a media organisation already uses into a thinking partner for its innovation work, one that pauses before it answers. It draws on the foresight methodology of the Copenhagen Institute for Futures Studies (CIFS) and on other expert knowledge of media and technology. When someone brings it a plan or an idea, the assistant first helps them find the assumption about the future that the idea depends on, and then tests the idea against the different futures that could follow. It never says which future will arrive, and it leaves the ideas and the writing to the people whose decision it is.
 
-The kit was developed by the Copenhagen Institute for Futures Studies and the Danish School of Media and Journalism in AI Medialab Denmark, together with Danish media organisations and experts from the media and tech industry, and funded by the Google News Initiative.
+<img src="assets/banner.png" alt="Developed by the Copenhagen Institute for Futures Studies, as part of AI Medialab Denmark, funded by the Google News Initiative; with the Danish School of Media and Journalism (DMJX), Danish media organisations and experts from the media and tech industry." width="100%">
 
 ## Install
 
@@ -57,6 +57,7 @@ graph/
 └── graph.html             the kit drawn as a graph: download it and open it in a browser
 
 assets/
+├── banner.png             who made the kit, shown at the top
 ├── graph.png              the still of the graph shown below
 └── logo.svg               the kit's mark
 
