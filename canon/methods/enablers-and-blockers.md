@@ -11,7 +11,7 @@ sources:
   - id: ref-toolkit-2026
     resource: "CIFS Toolkit for Applied Strategic Foresight, 2026 edition, section Enablers & Blockers"
   - id: root-gordon-deft
-    resource: "Gordon, A. (2010), A DEFT Approach to Trend-based Foresight"
+    resource: "Gordon, A. (2010), A DEFT Approach to Trend-based Foresight, Foresight: The International Journal of Applied Forecasting 17, pages 13 to 18"
 ---
 
 # Enablers and blockers

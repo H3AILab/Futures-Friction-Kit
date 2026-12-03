@@ -11,7 +11,7 @@ sources:
   - id: root-mosbech-2026
     resource: "Mosbech, H. (2026) Eksistentiel innovation: Journalistikkens fremtid i den flydende æra, Center for Journalistik, SDU, sections Det eksistentielle pres, Opmærksomheden splintrer and Potentialet og faren i det flydende"
   - id: root-scharfbillig-2026
-    resource: "Scharfbillig, M. et al. (2026) Fractured Reality"
+    resource: "Scharfbillig, M. et al. (2026), Fractured Reality: How Democracy Can Win the Global Struggle over the Information Space, European Commission Joint Research Centre, Publications Office of the European Union"
 ---
 
 # Attention splinters

@@ -6,6 +6,7 @@ status: stable
 use_when: "foresight work is done and the person must turn it into strategic choices by testing current plans, deriving new options or probing with prototypes"
 depends_on:
   - /canon/concepts/scenarios.md
+  - /canon/methods/wind-tunnelling.md
 ---
 
 # From foresight to strategy

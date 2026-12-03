@@ -4,8 +4,9 @@ Futures Friction Kit licence
 material.
 
 CIFS developed the Futures Friction Kit as part of AI Medialab Denmark, a
-collaboration with the Danish School of Media and Journalism (DMJX) funded by
-the Google News Initiative.
+collaboration of the Center for AI at the Danish School of Media and
+Journalism (DMJX) and the H3 AI Lab at Copenhagen Institute for Futures
+Studies (CIFS), funded by the Google News Initiative.
 
 
 Use, adapt and share

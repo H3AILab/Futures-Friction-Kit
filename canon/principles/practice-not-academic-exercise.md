@@ -6,7 +6,7 @@ status: stable
 use_when: "someone doubts foresight is rigorous, or fears it is too theoretical to use, and needs to see how method and practical judgement combine"
 sources:
   - id: ref-principles
-    resource: CIFS' 10 Principles for Strategic Foresight
+    resource: "Copenhagen Institute for Futures Studies (2022), CIFS' 10 Principles for Strategic Foresight"
 ---
 
 # Applying strategic foresight in practice is not an academic exercise

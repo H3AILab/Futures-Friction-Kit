@@ -7,6 +7,8 @@ use_when: "a plan for international, regional or local coverage, or for growth m
 sources:
   - id: ref-megatrends
     resource: "CIFS (2026), Megatrends: The foundations of long-term change, chapter The New Face of Urbanisation"
+depends_on:
+  - /canon/concepts/megatrends.md
 ---
 
 # The new face of urbanisation

@@ -6,7 +6,7 @@ status: stable
 use_when: "a plan rests on assumptions about distribution, legacy revenue, business models or audiences that the media sector's shifting conditions may no longer support"
 sources:
   - id: interviews
-    resource: interview programme with media organisations, 2026
+    resource: input to the Futures Friction Kit from participating media organisations and experts, 2026
 ---
 
 # Sector conditions

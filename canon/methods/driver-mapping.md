@@ -8,13 +8,14 @@ depends_on:
   - /canon/concepts/drivers-of-change.md
   - /canon/methods/horizon-and-environmental-scanning.md
   - /canon/concepts/trends.md
+  - /canon/methods/uncertainties-assessment.md
 sources:
   - id: ref-toolkit-2026
     resource: "CIFS Toolkit for Applied Strategic Foresight, 2026 edition, section Driver Mapping"
   - id: root-uk-futures-toolkit
     resource: "UK Government Office for Science (2024), The Futures Toolkit"
   - id: root-lum-verge
-    resource: "Lum, R. (2014), Verge: a General Practice Framework for Futures Work"
+    resource: "Lum, R. (2014), Verge: a General Practice Framework for Futures Work, APF Compass, Association of Professional Futurists, April 2014"
 ---
 
 # Driver mapping

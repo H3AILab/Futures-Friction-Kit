@@ -7,6 +7,8 @@ use_when: "a plan for health, wellbeing or service journalism assumes audiences 
 sources:
   - id: ref-megatrends
     resource: "CIFS (2026), Megatrends: The foundations of long-term change, chapter Health Beyond the Clinic"
+depends_on:
+  - /canon/concepts/megatrends.md
 ---
 
 # Health beyond the clinic

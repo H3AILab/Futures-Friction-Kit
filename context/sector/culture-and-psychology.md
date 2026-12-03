@@ -6,7 +6,7 @@ status: stable
 use_when: "a change or experiment meets fear for jobs, a newsroom built for accuracy rather than error, or consensus-seeking that makes the safe choice the default"
 sources:
   - id: interviews
-    resource: interview programme with media organisations, 2026
+    resource: input to the Futures Friction Kit from participating media organisations and experts, 2026
 ---
 
 # Culture and psychology

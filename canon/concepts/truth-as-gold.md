@@ -6,13 +6,14 @@ status: stable
 use_when: "the person is deciding how a news medium can make verified truth valuable, and worth paying for, as AI-made content floods and personalises information"
 depends_on:
   - /canon/concepts/existential-innovation.md
+  - /context/signals/attention-splinters.md
 sources:
   - id: root-mosbech-2026
     resource: "Mosbech, H. (2026) Eksistentiel innovation: Journalistikkens fremtid i den flydende æra, Center for Journalistik, SDU, section 4. princip: Ægte sandhed som guld. Byg selvkorrigerende mekanismer"
   - id: root-harari-2024
-    resource: "Harari, Y. N. (2024) Nexus"
+    resource: "Harari, Y. N. (2024), Nexus: A Brief History of Information Networks from the Stone Age to AI, Random House"
   - id: root-marconi-2026
-    resource: "Marconi, F. (2026) Who Will Monetize Truth? A Thesis for the Future of the Information Business"
+    resource: "Marconi, F. (2026), Who Will Monetize Truth? A Thesis for the Future of Information, AppliedXL Press"
 ---
 
 # True truth as gold

@@ -10,7 +10,7 @@ depends_on:
   - /canon/concepts/wild-cards.md
 sources:
   - id: root-voros-2003
-    resource: "Voros, J. (2003), A generic foresight process framework"
+    resource: "Voros, J. (2003), A generic foresight process framework, Foresight 5(3), pages 10 to 21"
 ---
 
 # The futures cone

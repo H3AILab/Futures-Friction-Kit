@@ -8,6 +8,8 @@ stale_after: 2028-01-01T00:00:00Z
 sources:
   - id: root-naij-fojo-2026-fang
     resource: "Fang, S. (2026), The information revolution will not be televised, in Stenbom Swedling, A. (ed.), Futures of Journalism, Nordic AI Journalism and Fojo Media Institute"
+depends_on:
+  - /canon/concepts/the-agentic-information-economy.md
 ---
 
 # Machines as the primary audience

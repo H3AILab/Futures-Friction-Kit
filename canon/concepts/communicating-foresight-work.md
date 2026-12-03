@@ -8,7 +8,7 @@ depends_on:
   - /canon/concepts/scenarios.md
 sources:
   - id: root-soif-2023
-    resource: "School of International Futures (2023), Beyond Strategic Planning: A Foresight Toolkit for Decision Makers"
+    resource: "Glenday, P., Ramakrishnan, K., California 100 and School of International Futures (2023), Beyond Strategic Planning: A Foresight Toolkit for Decision Makers, University of California"
 ---
 
 # Communicating foresight work

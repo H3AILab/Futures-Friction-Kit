@@ -26,13 +26,13 @@ If your AI tool works in a folder on your computer, such as Claude Code, install
 4. Upload `persona.md`, `index.md` and the folders `canon` and `context`. The rest of the download, this README and the folders `graph` and `installation-options`, is for you and not for the assistant.
 5. Describe a decision you face.
 
-If your assistant limits how many files you can upload, download `futures-friction-kit-lite.zip` from the `installation-options` folder instead: paste `instructions.md` and upload `persona.md`, `canon.md` and `context.md`.
+If your assistant limits how many files you can upload, download `futures-friction-kit-lite.zip` from the `installation-options` folder instead. Its `Read this` folder holds a one-page setup guide; from `Upload this to your AI`, paste the text of `instructions (copy this).md` as the instructions and upload `persona.md`, `canon.md` and `context.md`.
 
 The logic of your AI system might change. If a step does not match, ask your AI.
 
 ## What is in the kit
 
-The kit is a folder of plain text files in the Open Knowledge Format, and every one of them can be opened and read on this page. It is arranged so that an AI opens only what a question needs: every folder has an index with one line for each file, and every file begins with a short header that says what kind of knowledge it holds, the claim it makes, when it helps and what it rests on.
+The kit is a folder of plain text files, built on version 0.3 of the [Open Knowledge Format](https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md), an open format for knowledge that people and AI can both read. Every one of the files can be opened and read on this page. It is arranged so that an AI opens only what a question needs: every folder has an index with one line for each file, and every file begins with a short header that says what kind of knowledge it holds, the claim it makes, when it helps and what it rests on.
 
 ```text
 AGENTS.md                  what the assistant reads first: what to open, and when

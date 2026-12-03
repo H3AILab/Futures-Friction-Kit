@@ -11,7 +11,7 @@ sources:
   - id: ref-toolkit-2026
     resource: "CIFS Toolkit for Applied Strategic Foresight, 2026 edition, section Signposting"
   - id: root-schwartz-long-view
-    resource: "Schwartz, P. (1991), The Art of the Long View. Planning for the Future in an Uncertain World"
+    resource: "Schwartz, P. (1991), The Art of the Long View: Planning for the Future in an Uncertain World, Doubleday Currency"
 ---
 
 # Signposting

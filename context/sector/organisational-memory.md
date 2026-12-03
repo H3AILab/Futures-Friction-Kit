@@ -6,7 +6,7 @@ status: stable
 use_when: "a plan risks repeating earlier attempts, or the organisation wants to capture what it has learned in a shared knowledge base or 'organisation brain'"
 sources:
   - id: interviews
-    resource: interview programme with media organisations, 2026
+    resource: input to the Futures Friction Kit from participating media organisations and experts, 2026
 ---
 
 # Organisational memory

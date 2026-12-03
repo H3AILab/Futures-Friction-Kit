@@ -7,11 +7,11 @@ sources:
   - id: ref-hvitved-2026
     resource: "Hvitved, S. (2026), Futures friction: a new approach to how media organisations remember, learn and reimagine, in Stenbom Swedling, A. (ed.), Futures of Journalism, Nordic AI Journalism and Fojo Media Institute"
   - id: root-forte-2023
-    resource: "Forte, T. (2023), Building a Second Brain: The Definitive Introductory Guide"
+    resource: "Forte, T. (2023), Building a Second Brain: The Definitive Introductory Guide, Forte Labs"
   - id: root-bush-1945
     resource: "Bush, V. (1945), As We May Think, The Atlantic Monthly"
   - id: root-karpathy-llm-wiki
-    resource: "Karpathy, A. (undated), LLM Wiki, a published note on GitHub"
+    resource: "Karpathy, A. (2026), LLM Wiki, GitHub Gist"
 use_when: an organisation wants to learn from what others have tried and why, or is deciding who controls shared knowledge, what can be reused and which AI systems may access it
 ---
 

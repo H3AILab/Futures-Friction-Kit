@@ -11,9 +11,9 @@ sources:
   - id: ref-toolkit-2026
     resource: "CIFS Toolkit for Applied Strategic Foresight, 2026 edition, section Three Horizons"
   - id: root-sharpe-three-horizons
-    resource: "Sharpe, B. (2013), The Three Horizons: The Patterning of Hope"
+    resource: "Sharpe, B. (2013), Three Horizons: The Patterning of Hope, Triarchy Press"
   - id: root-curry-hodgson-2008
-    resource: "Curry, A. & Hodgson, A. (2008), Seeing in Multiple Horizons"
+    resource: "Curry, A. and Hodgson, A. (2008), Seeing in Multiple Horizons: Connecting Futures to Strategy, Journal of Futures Studies 13(1), pages 1 to 20"
 ---
 
 # Three horizons

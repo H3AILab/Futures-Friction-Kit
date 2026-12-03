@@ -8,11 +8,12 @@ depends_on:
   - /canon/concepts/the-friction-field.md
   - /canon/concepts/trends.md
   - /canon/concepts/weak-signals.md
+  - /canon/methods/uncertainties-assessment.md
 sources:
   - id: ref-toolkit-2026
     resource: "CIFS Toolkit for Applied Strategic Foresight, 2026 edition, section Futures Triangle"
   - id: root-inayatullah-six-pillars
-    resource: "Inayatullah, S. (2008), Six Pillars: Futures Thinking for Transformation"
+    resource: "Inayatullah, S. (2008), Six pillars: futures thinking for transforming, Foresight 10(1), pages 4 to 21"
 ---
 
 # Futures triangle

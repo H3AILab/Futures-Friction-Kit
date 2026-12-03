@@ -6,7 +6,7 @@ status: stable
 use_when: "reasoning about the future leans on straight-line projection, holding all else equal, a fixed destination, prediction or personal exemption"
 sources:
   - id: root-milojevic-futures-fallacies
-    resource: "Milojević, I., futures fallacies"
+    resource: "Milojević, I. (2021), Futures Fallacies: What They Are and What We Can Do About Them, Journal of Futures Studies 25(4), pages 1 to 16"
 ---
 
 # Futures fallacies

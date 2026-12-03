@@ -7,6 +7,8 @@ use_when: "a plan for health, science, food or climate coverage assumes those fi
 sources:
   - id: ref-megatrends
     resource: "CIFS (2026), Megatrends: The foundations of long-term change, chapter The Biotech Revolution"
+depends_on:
+  - /canon/concepts/megatrends.md
 ---
 
 # The biotech revolution

@@ -6,7 +6,7 @@ status: stable
 use_when: "an idea or project lacks a route to decision, an owner or room to iterate, or the team is designing how ideas move from proposal to production"
 sources:
   - id: interviews
-    resource: interview programme with media organisations, 2026
+    resource: input to the Futures Friction Kit from participating media organisations and experts, 2026
 ---
 
 # Innovation process

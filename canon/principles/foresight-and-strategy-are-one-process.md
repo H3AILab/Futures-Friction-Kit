@@ -6,7 +6,7 @@ status: stable
 use_when: "someone expects foresight to deliver a strategy, or plans strategy without foresight, and needs to see how the two connect"
 sources:
   - id: ref-principles
-    resource: CIFS' 10 Principles for Strategic Foresight
+    resource: "Copenhagen Institute for Futures Studies (2022), CIFS' 10 Principles for Strategic Foresight"
 ---
 
 # Foresight and strategy are complementary parts of one process

@@ -13,9 +13,7 @@ sources:
   - id: ref-futures-of-technology-2
     resource: "CIFS H3 AI Lab (2026), Exploring the Futures of Technology 2.0, section Liquid foresight: When foresight becomes AI-mediated"
   - id: ref-using-the-future-liquid-foresight
-    resource: "Hvitved, S. and Holm Hansen, B. (2025), Liquid Foresight in an AI-Mediated World, in Copenhagen Institute for Futures Studies, Using the Future, pages 53 to 55"
-  - id: root-wack-reperception
-    resource: "Wack, P., on reperception, as paraphrased in Hvitved and Holm Hansen (2025), Liquid Foresight in an AI-Mediated World"
+    resource: "Hvitved, S. and Holm Hansen, B. (2025), Liquid Foresight in an AI-Mediated World, in Copenhagen Institute for Futures Studies, Using the Future: Contributions to the Field of Foresight, pages 53 to 55"
 ---
 
 # Liquid foresight

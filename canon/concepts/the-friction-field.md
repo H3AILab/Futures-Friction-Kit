@@ -9,7 +9,7 @@ depends_on:
   - /canon/concepts/trends.md
 sources:
   - id: root-gordon-deft
-    resource: "Gordon, A. (2010), A DEFT Approach to Trend-based Foresight"
+    resource: "Gordon, A. (2010), A DEFT Approach to Trend-based Foresight, Foresight: The International Journal of Applied Forecasting 17, pages 13 to 18"
 ---
 
 # The friction field

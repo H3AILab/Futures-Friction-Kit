@@ -6,7 +6,7 @@ status: stable
 use_when: "the person judges foresight only by its outputs and needs to see the value of the process in learning and shared understanding"
 sources:
   - id: ref-principles
-    resource: CIFS' 10 Principles for Strategic Foresight
+    resource: "Copenhagen Institute for Futures Studies (2022), CIFS' 10 Principles for Strategic Foresight"
 ---
 
 # The strategic foresight process is at least as important as the final outcomes

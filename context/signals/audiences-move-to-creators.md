@@ -9,7 +9,7 @@ sources:
   - id: root-mosbech-2026
     resource: "Mosbech, H. (2026) Eksistentiel innovation: Journalistikkens fremtid i den flydende æra, Center for Journalistik, SDU, sections Det eksistentielle pres and Den anden vej: Mennesket først"
   - id: root-reuters-dnr-2026
-    resource: "Reuters Institute Digital News Report 2026"
+    resource: "Egan, J., Robertson, C. T., Ross Arguedas, A., Newman, N., Nielsen, R. K., Mukherjee, M. and Fletcher, R. (2026), Reuters Institute Digital News Report 2026, Reuters Institute for the Study of Journalism"
   - id: root-angwin-2024
     resource: "Angwin, J. (2024) The Future of Trustworthy Information: Learning from Online Content Creators, Shorenstein Center"
 ---

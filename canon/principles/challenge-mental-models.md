@@ -9,7 +9,7 @@ depends_on:
   - /canon/concepts/cognitive-biases-in-futures-thinking.md
 sources:
   - id: ref-principles
-    resource: CIFS' 10 Principles for Strategic Foresight
+    resource: "Copenhagen Institute for Futures Studies (2022), CIFS' 10 Principles for Strategic Foresight"
 ---
 
 # Strategic foresight seeks to challenge mental models and organisational perspectives

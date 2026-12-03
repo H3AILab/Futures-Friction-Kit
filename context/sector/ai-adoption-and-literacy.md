@@ -6,7 +6,7 @@ status: stable
 use_when: "a plan assumes staff already use AI widely and well, leaves adoption, training and shadow use unowned, or depends on how people read, question, feed and set up AI assistants"
 sources:
   - id: interviews
-    resource: interview programme with media organisations, 2026
+    resource: input to the Futures Friction Kit from participating media organisations and experts, 2026
 ---
 
 # AI adoption and literacy

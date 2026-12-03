@@ -7,6 +7,8 @@ use_when: "a plan for foreign coverage, international partnerships or technology
 sources:
   - id: ref-megatrends
     resource: "CIFS (2026), Megatrends: The foundations of long-term change, chapter Shifting World Order"
+depends_on:
+  - /canon/concepts/megatrends.md
 ---
 
 # Shifting world order

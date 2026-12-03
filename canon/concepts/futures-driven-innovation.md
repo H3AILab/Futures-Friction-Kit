@@ -6,6 +6,7 @@ status: stable
 use_when: "an innovation decision should start from where today's models will fall short, and be placed deliberately on a time horizon rather than all treated as near term"
 depends_on:
   - /canon/concepts/three-horizons-of-ai-mediated-transformation.md
+  - /canon/methods/three-horizons.md
 sources:
   - id: ref-futures-of-technology-2
     resource: "CIFS H3 AI Lab (2026), Exploring the Futures of Technology 2.0, section Futures-driven innovation"

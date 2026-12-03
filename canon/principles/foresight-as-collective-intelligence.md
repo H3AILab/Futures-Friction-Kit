@@ -6,7 +6,7 @@ status: stable
 use_when: "the person plans to do foresight alone or with a like-minded group and needs to see why diverse perspectives and dialogue are essential"
 sources:
   - id: ref-principles
-    resource: CIFS' 10 Principles for Strategic Foresight
+    resource: "Copenhagen Institute for Futures Studies (2022), CIFS' 10 Principles for Strategic Foresight"
 ---
 
 # Strategic foresight should be approached as a form of collective intelligence

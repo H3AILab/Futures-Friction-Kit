@@ -8,6 +8,7 @@ depends_on:
   - /canon/concepts/scoping-a-foresight-project.md
   - /canon/concepts/uncertainty.md
   - /canon/concepts/scenarios.md
+  - /canon/methods/scenario-development.md
 ---
 
 # The CIFS foresight process

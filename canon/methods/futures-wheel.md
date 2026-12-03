@@ -10,7 +10,7 @@ sources:
   - id: root-glenn-futures-wheel
     resource: "Glenn, J.C. (2009), The Futures Wheel, Futures Research Methodology V3.0, The Millennium Project"
   - id: root-california-100-soif
-    resource: "California 100 & School of International Futures (2023), Beyond Strategic Planning: A Foresight Toolkit for Decision Makers"
+    resource: "Glenday, P., Ramakrishnan, K., California 100 and School of International Futures (2023), Beyond Strategic Planning: A Foresight Toolkit for Decision Makers, University of California"
 ---
 
 # Futures wheel

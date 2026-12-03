@@ -7,6 +7,8 @@ use_when: "a plan assumes a shared household audience, a mass front page or stab
 sources:
   - id: ref-megatrends
     resource: "CIFS (2026), Megatrends: The foundations of long-term change, chapter Individualised Everyday Life"
+depends_on:
+  - /canon/concepts/megatrends.md
 ---
 
 # Individualised everyday life

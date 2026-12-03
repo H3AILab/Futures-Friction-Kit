@@ -6,9 +6,9 @@ status: stable
 use_when: "someone questions whether foresight pays off, or how much foresight an organisation actually needs for its environment"
 sources:
   - id: root-rohrbeck-2018
-    resource: "Rohrbeck, R., Kum, M. E., Jissink, T. & Gordon, A. (2018), Corporate Foresight Benchmarking Report 2018"
+    resource: "Rohrbeck, R., Etingue Kum, M., Jissink, T. and Gordon, A. V. (2018), Corporate Foresight Benchmarking Report 2018: How Leading Firms Build a Superior Position in Markets of the Future, SSRN, doi 10.2139/ssrn.3178562"
   - id: root-pwc-ceo-survey-2025
-    resource: "PwC, 28th Annual Global CEO Survey (2025)"
+    resource: "PwC (2025), 28th Annual Global CEO Survey"
 ---
 
 # Future-preparedness and performance

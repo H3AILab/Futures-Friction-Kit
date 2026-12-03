@@ -6,7 +6,7 @@ status: stable
 use_when: "strategy set at the top must reach operational levels, planning horizons are shrinking, or the team relies on strategy and sprint tools rather than futures practice"
 sources:
   - id: interviews
-    resource: interview programme with media organisations, 2026
+    resource: input to the Futures Friction Kit from participating media organisations and experts, 2026
 ---
 
 # Strategy, planning and practice

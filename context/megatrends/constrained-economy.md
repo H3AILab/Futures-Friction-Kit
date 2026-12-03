@@ -7,6 +7,8 @@ use_when: "a business case assumes advertising, subscription or public funding w
 sources:
   - id: ref-megatrends
     resource: "CIFS (2026), Megatrends: The foundations of long-term change, chapter The Constrained Economy"
+depends_on:
+  - /canon/concepts/megatrends.md
 ---
 
 # The constrained economy

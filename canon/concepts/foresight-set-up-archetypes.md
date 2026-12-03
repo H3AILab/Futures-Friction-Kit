@@ -6,7 +6,7 @@ status: stable
 use_when: "the person is working out where foresight sits in their organisation, who carries it, and what that set-up can and cannot reach"
 sources:
   - id: root-iftf-2022
-    resource: "Institute for the Future (2022), foresight set-up archetypes"
+    resource: "Institute for the Future (2020), Toward Future Readiness: A Playbook for Building Foresight Capacity, chapter 4, Action Archetypes, IFTF Vantage"
 ---
 
 # Foresight set-up archetypes

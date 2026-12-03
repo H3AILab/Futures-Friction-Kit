@@ -6,7 +6,7 @@ status: stable
 use_when: "the person relies on forecasts and numbers alone and needs to see why external change, outcomes beyond the numbers and overlooked signals should shape decisions"
 sources:
   - id: ref-principles
-    resource: CIFS' 10 Principles for Strategic Foresight
+    resource: "Copenhagen Institute for Futures Studies (2022), CIFS' 10 Principles for Strategic Foresight"
 ---
 
 # Strategic foresight is a systems-thinking approach to support resilient organisational futures

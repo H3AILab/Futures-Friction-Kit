@@ -9,9 +9,9 @@ sources:
   - id: root-mosbech-2026
     resource: "Mosbech, H. (2026) Eksistentiel innovation: Journalistikkens fremtid i den flydende æra, Center for Journalistik, SDU, sections Det eksistentielle pres and Hvad hvis folk er … ligeglade?"
   - id: root-birkemose-2026
-    resource: "Birkemose, J. (2026) Mediernes trumfkort trues af ny kultur"
+    resource: "Birkemose, J. (2026), Mediernes trumfkort trues af ny kultur, Medietrends, 13 March 2026"
   - id: root-cjr-2026
-    resource: "AI Versus Accuracy? We're Willing to Make the Trade-Off, Columbia Journalism Review, 2026"
+    resource: "Jaźwińska, K. and Chandrasekar, A. (2026), AI Versus Accuracy? We're Willing to Make the Trade-Off, Columbia Journalism Review, 26 February 2026"
 ---
 
 # Convenience over accuracy

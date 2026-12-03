@@ -13,9 +13,7 @@ sources:
   - id: ref-toolkit-2026
     resource: "CIFS Toolkit for Applied Strategic Foresight, 2026 edition, section Vocabulary of the Future"
   - id: ref-using-the-future-liquid-foresight
-    resource: "Hvitved, S. and Holm Hansen, B. (2025), Liquid Foresight in an AI-Mediated World, in Copenhagen Institute for Futures Studies, Using the Future, pages 53 to 55"
-  - id: root-wack-reperception
-    resource: "Wack, P., on reperception, as paraphrased in Hvitved and Holm Hansen (2025), Liquid Foresight in an AI-Mediated World"
+    resource: "Hvitved, S. and Holm Hansen, B. (2025), Liquid Foresight in an AI-Mediated World, in Copenhagen Institute for Futures Studies, Using the Future: Contributions to the Field of Foresight, pages 53 to 55"
 ---
 
 # Reperception

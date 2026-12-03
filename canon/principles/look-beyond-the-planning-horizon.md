@@ -6,7 +6,7 @@ status: stable
 use_when: "the discussion is confined to the three-to-five-year planning horizon and the person needs a reason to look ten or more years out"
 sources:
   - id: ref-principles
-    resource: CIFS' 10 Principles for Strategic Foresight
+    resource: "Copenhagen Institute for Futures Studies (2022), CIFS' 10 Principles for Strategic Foresight"
 ---
 
 # Strategic foresight looks beyond the traditional strategic planning time horizon

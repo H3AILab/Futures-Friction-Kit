@@ -6,6 +6,7 @@ status: stable
 use_when: "scenarios exist and the person needs to work out what one future would mean for users, the competitive landscape and the organisation's strategic direction"
 depends_on:
   - /canon/methods/scenario-development.md
+  - /canon/methods/wind-tunnelling.md
 ---
 
 # Scenario immersion

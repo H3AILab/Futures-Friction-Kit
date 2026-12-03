@@ -11,7 +11,7 @@ sources:
   - id: ref-toolkit-2026
     resource: "CIFS Toolkit for Applied Strategic Foresight, 2026 edition, section Causal Layered Analysis"
   - id: root-inayatullah-cla
-    resource: "Inayatullah, S. (2019), Causal Layered Analysis: A Four-Level Approach to Alternative Futures"
+    resource: "Inayatullah, S. (2017), Causal Layered Analysis: A Four-Level Approach to Alternative Futures, in Prospective and Strategic Foresight Toolbox, Futuribles International"
 ---
 
 # Causal layered analysis

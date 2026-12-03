@@ -7,6 +7,9 @@ use_when: "a plan treats AI as a tool to adopt, not as infrastructure that will 
 sources:
   - id: ref-megatrends
     resource: "CIFS (2026), Megatrends: The foundations of long-term change, chapter The Rise of Embedded AI"
+depends_on:
+  - /canon/concepts/second-brains.md
+  - /canon/concepts/megatrends.md
 ---
 
 # The rise of embedded AI

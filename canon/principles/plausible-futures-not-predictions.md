@@ -6,7 +6,7 @@ status: stable
 use_when: "someone asks what will happen or wants a forecast, and needs to understand why foresight explores plausible futures instead of predicting"
 sources:
   - id: ref-principles
-    resource: CIFS' 10 Principles for Strategic Foresight
+    resource: "Copenhagen Institute for Futures Studies (2022), CIFS' 10 Principles for Strategic Foresight"
 ---
 
 # Strategic foresight explores plausible futures rather than making predictions

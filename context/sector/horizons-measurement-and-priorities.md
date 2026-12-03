@@ -6,7 +6,7 @@ status: stable
 use_when: "long-horizon or radical work is judged on the same near-term KPIs and return as operations, or the question is how to measure and prioritise it"
 sources:
   - id: interviews
-    resource: interview programme with media organisations, 2026
+    resource: input to the Futures Friction Kit from participating media organisations and experts, 2026
 ---
 
 # Horizons, measurement and priorities

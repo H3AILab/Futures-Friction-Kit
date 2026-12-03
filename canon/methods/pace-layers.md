@@ -8,9 +8,9 @@ sources:
   - id: ref-toolkit-2026
     resource: "CIFS Toolkit for Applied Strategic Foresight, 2026 edition, section Pace Layers"
   - id: root-brand-pace-layering
-    resource: "Brand, S. (2018), Pace Layering: How Complex Systems Learn and Keep Learning"
+    resource: "Brand, S. (2018), Pace Layering: How Complex Systems Learn and Keep Learning, Journal of Design and Science, MIT Press, doi 10.21428/7f2e5f08"
   - id: root-california-100-soif
-    resource: "California 100 & School of International Futures (2023), Beyond Strategic Planning: A Foresight Toolkit for Decision Makers"
+    resource: "Glenday, P., Ramakrishnan, K., California 100 and School of International Futures (2023), Beyond Strategic Planning: A Foresight Toolkit for Decision Makers, University of California"
 ---
 
 # Pace layers

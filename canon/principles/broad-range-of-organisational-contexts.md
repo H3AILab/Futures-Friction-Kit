@@ -6,7 +6,7 @@ status: stable
 use_when: "someone asks what foresight is good for or whether it fits their purpose, from anticipating risks and innovation to stress-testing strategy or thought leadership"
 sources:
   - id: ref-principles
-    resource: CIFS' 10 Principles for Strategic Foresight
+    resource: "Copenhagen Institute for Futures Studies (2022), CIFS' 10 Principles for Strategic Foresight"
 ---
 
 # Strategic foresight can be applied to a broad range of organisational contexts

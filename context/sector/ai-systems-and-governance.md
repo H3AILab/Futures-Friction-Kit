@@ -6,7 +6,7 @@ status: stable
 use_when: "a plan connects AI to internal data or archives, or builds a shared AI tool, and meets data protection, EU compliance, security review or staff fear of surveillance"
 sources:
   - id: interviews
-    resource: interview programme with media organisations, 2026
+    resource: input to the Futures Friction Kit from participating media organisations and experts, 2026
 ---
 
 # AI systems and governance

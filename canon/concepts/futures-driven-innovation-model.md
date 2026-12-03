@@ -7,7 +7,7 @@ sources:
   - id: root-kahler-seelbach-2024
     resource: "Kähler, M. T. and Seelbach, A. (2024), Strategic Customer Foresight Management"
   - id: root-eller-hofmann-schwarz-2020
-    resource: "Eller, E., Hofmann, R. and Schwarz, J. O. (2020), The Customer Foresight Territory, Marketing Review St. Gallen 2020(3), pp. 888 to 895"
+    resource: "Eller, E., Hofmann, R. and Schwarz, J. O. (2020), The Customer Foresight Territory, Marketing Review St. Gallen 37(3), pages 12 to 19"
 use_when: an innovation or strategic choice is being made from the present alone, without the contexts and structures that shaped today's patterns or the possible futures that could change them
 depends_on:
   - /canon/concepts/futures-driven-innovation.md

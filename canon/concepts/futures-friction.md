@@ -7,7 +7,7 @@ sources:
   - id: ref-hvitved-2026
     resource: "Hvitved, S. (2026), Futures friction: a new approach to how media organisations remember, learn and reimagine, in Stenbom Swedling, A. (ed.), Futures of Journalism, Nordic AI Journalism and Fojo Media Institute"
   - id: root-wadinambiarachchi-2024
-    resource: "Wadinambiarachchi, S. et al. (2024), The Effects of Generative AI on Design Fixation and Divergent Thinking"
+    resource: "Wadinambiarachchi, S., Kelly, R. M., Pareek, S., Zhou, Q. and Velloso, E. (2024), The Effects of Generative AI on Design Fixation and Divergent Thinking, Proceedings of the CHI Conference on Human Factors in Computing Systems (CHI '24), ACM, doi 10.1145/3613904.3642919"
 use_when: an idea feels settled by a convincing answer, a plan is judged only by today's metrics, or a team wants to test what must remain true for an idea to make sense
 depends_on:
   - /canon/concepts/second-brains.md

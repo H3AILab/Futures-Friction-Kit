@@ -9,7 +9,7 @@ sources:
   - id: root-mosbech-2026
     resource: "Mosbech, H. (2026) Eksistentiel innovation: Journalistikkens fremtid i den flydende æra, Center for Journalistik, SDU, section Samarbejde: De innovationer, der er svære at løfte alene"
   - id: root-marconi-2026
-    resource: "Marconi, F. (2026) Who Will Monetize Truth? A Thesis for the Future of the Information Business"
+    resource: "Marconi, F. (2026), Who Will Monetize Truth? A Thesis for the Future of Information, AppliedXL Press"
 ---
 
 # The knowledge freezer

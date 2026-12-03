@@ -7,9 +7,10 @@ use_when: "the person has a scenario in hand and needs to turn its opportunities
 depends_on:
   - /canon/methods/scenario-development.md
   - /canon/methods/scenario-immersion.md
+  - /canon/methods/wind-tunnelling.md
 sources:
   - id: root-porter-1985
-    resource: "Porter, M. (1985), Competitive Advantage"
+    resource: "Porter, M. E. (1985), Competitive Advantage: Creating and Sustaining Superior Performance, Free Press"
 ---
 
 # Futures SWOT-TOWS

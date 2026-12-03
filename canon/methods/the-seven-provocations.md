@@ -10,7 +10,7 @@ sources:
   - id: ref-toolkit-2026
     resource: "CIFS Toolkit for Applied Strategic Foresight, 2026 edition, section The Seven Provocations"
   - id: root-ostergaard-seven-provocations
-    resource: "Østergaard, S.F. (2025), The Seven Provocations, in Copenhagen Institute for Futures Studies, Using the Future"
+    resource: "Østergaard, S.F. (2025), The Seven Provocations, in Copenhagen Institute for Futures Studies, Using the Future: Contributions to the Field of Foresight"
 ---
 
 # The Seven Provocations

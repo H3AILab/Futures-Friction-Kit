@@ -10,7 +10,7 @@ sources:
   - id: ref-toolkit-2026
     resource: "CIFS Toolkit for Applied Strategic Foresight, 2026 edition, section Vocabulary of the Future"
   - id: root-taleb-2007
-    resource: "Taleb, N. N. (2007), The Black Swan"
+    resource: "Taleb, N. N. (2007), The Black Swan: The Impact of the Highly Improbable, Random House"
 ---
 
 # Forecasting

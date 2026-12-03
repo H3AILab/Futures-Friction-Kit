@@ -8,7 +8,7 @@ sources:
   - id: ref-toolkit-2026
     resource: "CIFS Toolkit for Applied Strategic Foresight, 2026 edition, section Vocabulary of the Future"
   - id: root-van-der-laan-2021
-    resource: "Van der Laan, L. (2021), Disentangling strategic foresight? A critical analysis of the term building on the pioneering work of Richard Slaughter"
+    resource: "Van der Laan, L. (2021), Disentangling strategic foresight? A critical analysis of the term building on the pioneering work of Richard Slaughter, Futures 132, 102782"
 ---
 
 # Strategic foresight

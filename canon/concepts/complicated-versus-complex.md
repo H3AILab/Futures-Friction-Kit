@@ -6,7 +6,7 @@ status: stable
 use_when: "the person needs to judge whether a problem can be analysed to a right answer or must be explored, and so whether forecasting or foresight fits"
 sources:
   - id: root-cynefin-framework
-    resource: "The Cynefin framework"
+    resource: "Snowden, D. J. and Boone, M. E. (2007), A Leader's Framework for Decision Making, Harvard Business Review 85(11), pages 68 to 76"
 ---
 
 # Complicated versus complex

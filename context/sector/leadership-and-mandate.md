@@ -6,7 +6,7 @@ status: stable
 use_when: "long-horizon work needs leadership buy-in, a mandate or resources, or depends on a few individuals whose departure would take the capacity with them"
 sources:
   - id: interviews
-    resource: interview programme with media organisations, 2026
+    resource: input to the Futures Friction Kit from participating media organisations and experts, 2026
 ---
 
 # Leadership and mandate

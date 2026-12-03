@@ -7,6 +7,8 @@ use_when: "a plan touches climate coverage, energy and infrastructure costs, or 
 sources:
   - id: ref-megatrends
     resource: "CIFS (2026), Megatrends: The foundations of long-term change, chapter The Green Transition"
+depends_on:
+  - /canon/concepts/megatrends.md
 ---
 
 # The green transition

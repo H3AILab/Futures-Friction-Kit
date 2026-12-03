@@ -7,6 +7,8 @@ use_when: "a plan depends on cloud, platform or AI infrastructure owned by a few
 sources:
   - id: ref-megatrends
     resource: "CIFS (2026), Megatrends: The foundations of long-term change, chapter Power Through Networks"
+depends_on:
+  - /canon/concepts/megatrends.md
 ---
 
 # Power through networks

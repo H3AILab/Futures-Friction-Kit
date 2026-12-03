@@ -10,9 +10,9 @@ sources:
   - id: ref-futures-of-technology-2
     resource: "CIFS H3 AI Lab (2026), Exploring the Futures of Technology 2.0, section The three horizons of AI-mediated transformation"
   - id: root-sharpe-three-horizons
-    resource: "Sharpe, B. et al., The Three Horizons framework"
+    resource: "Sharpe, B., Hodgson, A., Leicester, G., Lyon, A. and Fazey, I. (2016), Three horizons: a pathways practice for transformation, Ecology and Society 21(2), 47"
   - id: root-choudary-reshuffle
-    resource: "Choudary, S.P. (2025), Reshuffle: Who Wins when AI Restacks the Knowledge Economy"
+    resource: "Choudary, S.P. (2025), Reshuffle: Who Wins When AI Restacks the Knowledge Economy, independently published"
 ---
 
 # The three horizons of AI-mediated transformation

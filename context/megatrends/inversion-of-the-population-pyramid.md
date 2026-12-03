@@ -7,6 +7,8 @@ use_when: "a plan assumes today's age mix of audience, subscribers or staff will
 sources:
   - id: ref-megatrends
     resource: "CIFS (2026), Megatrends: The foundations of long-term change, chapter Inversion of the Population Pyramid"
+depends_on:
+  - /canon/concepts/megatrends.md
 ---
 
 # Inversion of the population pyramid

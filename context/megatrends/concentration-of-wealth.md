@@ -6,6 +6,7 @@ status: stable
 use_when: "a plan depends on platform owners, wealthy patrons or philanthropic funders, or assumes a broad middle-class audience able and willing to pay for news"
 depends_on:
   - /context/megatrends/rise-of-embedded-ai.md
+  - /canon/concepts/megatrends.md
 sources:
   - id: ref-megatrends
     resource: "CIFS (2026), Megatrends: The foundations of long-term change, chapter Concentration of Wealth"

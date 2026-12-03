@@ -6,7 +6,7 @@ status: stable
 use_when: "the organisation is choosing where innovation should sit, such as a lab, spin-off, cross-functional team or forum, or struggles to carry ideas into production"
 sources:
   - id: interviews
-    resource: interview programme with media organisations, 2026
+    resource: input to the Futures Friction Kit from participating media organisations and experts, 2026
 ---
 
 # Innovation structures

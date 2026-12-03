@@ -13,7 +13,7 @@ sources:
   - id: root-un-global-pulse-vision-building
     resource: "UN Global Pulse (2023), Vision Building"
   - id: root-sibbet-vision-canvas
-    resource: "Sibbet, D. (n.d.), 5 Bold Steps Vision Canvas"
+    resource: "Sibbet, D. (n.d.), 5 Bold Steps Vision Canvas, The Grove Consultants International"
 ---
 
 # Visioning (preferred future)
