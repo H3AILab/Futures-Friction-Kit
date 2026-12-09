@@ -2,7 +2,7 @@
 type: Concept
 title: First principles
 description: Peels a problem down to the basic assumption that cannot be reduced further and asks what you would build today without the history of the newspaper, so innovation starts from the need rather than the inherited form.
-status: draft
+status: stable
 sources:
   - id: root-mosbech-2026
     resource: "Mosbech, H. (2026) Eksistentiel innovation: Journalistikkens fremtid i den flydende æra, Center for Journalistik, SDU, printed pp. 10 to 13 and 17"

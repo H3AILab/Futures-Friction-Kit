@@ -4,6 +4,9 @@ title: The CIFS foresight process
 description: Foresight runs from scope through awareness, uncertainty, alternative futures and implications to action, diverging twice and converging twice, and then works future-back to shape decisions.
 status: stable
 use_when: "the person needs to see where a piece of foresight work sits in the arc from scoping through uncertainties and scenarios to strategic action"
+sources:
+  - id: ref-toolkit-2026
+    resource: "CIFS Toolkit for Applied Strategic Foresight, 2026 edition, sections Scoping a Foresight Project, Awareness of Change, Dynamics of Change, Alternative Futures and Strategic Insights & Action"
 depends_on:
   - /canon/concepts/scoping-a-foresight-project.md
   - /canon/concepts/uncertainty.md

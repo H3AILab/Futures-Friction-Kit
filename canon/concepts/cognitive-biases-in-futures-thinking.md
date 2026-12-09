@@ -4,6 +4,9 @@ title: Cognitive biases in futures thinking
 description: Five biases, from status quo to groupthink, distort how people read change before any method is applied.
 status: stable
 use_when: "a team's reading of change looks coloured by attachment to the status quo, confirmation, expertise, recent events or consensus, and the bias needs naming"
+sources:
+  - id: ref-using-the-future-2020-biases
+    resource: "Copenhagen Institute for Futures Studies (2020), Don't let your biases guide your decision-making, in Using the Future: Embracing uncertainty, improving decision-making and democratising tomorrow, Copenhagen Institute for Futures Studies, Scenario Reports No. 03, from page 16"
 depends_on:
   - /canon/principles/foresight-as-collective-intelligence.md
 ---

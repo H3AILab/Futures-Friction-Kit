@@ -2,7 +2,7 @@
 type: Method
 title: Reimagine
 description: Reconsiders how a product, service or process creates value when its present form is no longer taken for granted.
-status: draft
+status: stable
 sources:
   - id: ref-toolkit-2026
     resource: "CIFS Toolkit for Applied Strategic Foresight, 2026 edition, section Causal Layered Analysis"

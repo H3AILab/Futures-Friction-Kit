@@ -4,6 +4,11 @@ title: Assumptions
 description: Beliefs taken as true without being tested shape decisions and forecasts alike, and the most dangerous are the ones nobody has said aloud.
 status: stable
 use_when: "a plan or view of the future rests on beliefs nobody has tested or said aloud, and they need surfacing and questioning"
+sources:
+  - id: ref-using-the-future-2025-ostergaard
+    resource: "Østergaard, S.F. (2025), The Seven Provocations, in Copenhagen Institute for Futures Studies, Using the Future: Contributions to the Field of Foresight"
+  - id: ref-using-the-future-2020-augmented-futurist
+    resource: "Copenhagen Institute for Futures Studies (2020), The augmented futurist, in Using the Future: Embracing uncertainty, improving decision-making and democratising tomorrow, Copenhagen Institute for Futures Studies, Scenario Reports No. 03, page 34"
 ---
 
 # Assumptions

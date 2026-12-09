@@ -2,7 +2,7 @@
 type: Concept
 title: Futures-driven innovation model
 description: Knowledge of the past informs current patterns and behaviour, and the possible futures with their systemic changes and new logics inform the present decisions, so innovation and strategic choices are made from both directions at once.
-status: draft
+status: stable
 sources:
   - id: root-kahler-seelbach-2024
     resource: "Kähler, M. T. and Seelbach, A. (2024), Strategic Customer Foresight Management"

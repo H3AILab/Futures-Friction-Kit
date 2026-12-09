@@ -4,6 +4,9 @@ title: From foresight to strategy
 description: Foresight reaches strategy by testing existing initiatives against scenarios, by deriving new options from them, or by probing with prototypes that feed learning back.
 status: stable
 use_when: "foresight work is done and the person must turn it into strategic choices by testing current plans, deriving new options or probing with prototypes"
+sources:
+  - id: ref-using-the-future-2020-gordon
+    resource: "Gordon, A. V. (2020), Strategic foresight is not just for inspiration, in Using the Future: Embracing uncertainty, improving decision-making and democratising tomorrow, Copenhagen Institute for Futures Studies, Scenario Reports No. 03, pages 36 to 40"
 depends_on:
   - /canon/concepts/scenarios.md
   - /canon/methods/wind-tunnelling.md

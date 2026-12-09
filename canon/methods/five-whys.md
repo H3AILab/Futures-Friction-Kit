@@ -2,7 +2,7 @@
 type: Method
 title: Five Whys
 description: Gets beneath a product's inherited form by following its stated purpose and assumptions towards the need it is meant to serve.
-status: draft
+status: stable
 sources:
   - id: root-lean-enterprise-institute-5-whys
     resource: "Lean Enterprise Institute (undated), 5 Whys, citing Ohno, T. (1988), Toyota Production System, p. 17"

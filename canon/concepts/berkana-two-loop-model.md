@@ -2,7 +2,7 @@
 type: Concept
 title: Berkana two-loop model
 description: A dominant system peaks and declines while an emergent one grows from its margins, and the emergent system only becomes the next system of influence if its pioneers are named, connected, nourished and made visible.
-status: draft
+status: stable
 use_when: "a new initiative or its champion is being marginalised by the dominant system, or the person needs to see which role they and their organisation play in a transition"
 sources:
   - id: root-wheatley-frieze-emergence

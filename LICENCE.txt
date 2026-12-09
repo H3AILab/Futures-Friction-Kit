@@ -9,31 +9,43 @@ Journalism (DMJX) and the H3 AI Lab at Copenhagen Institute for Futures
 Studies (CIFS), funded by the Google News Initiative.
 
 
-Use, adapt and share
+What this licence covers
 
-The original assistant instructions and any other files explicitly marked as
-covered by this notice are licensed under Creative Commons
-Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+Everything in the kit written by CIFS is licensed under Creative Commons
+Attribution-NonCommercial 4.0 International (CC BY-NC 4.0). That includes
+the assistant's instructions, the files drawn from CIFS's own publications
+and the anonymised claims from the interview programme.
 The full text of that licence is at
 https://creativecommons.org/licenses/by-nc/4.0/legalcode
 
-The licence gives you permission to use and adapt those files. You can tailor
-the assistant to your team, add your organisation's own material and share
-the covered files or your adaptations free of charge.
+Files drawn from works by others, such as reports, essays and articles,
+remain under their authors' terms; each file names its source. Copy or share
+that material only as its licence, its rights holder or the law permits.
+
+
+Use, adapt and share
+
+You may use, adapt and share the kit free of charge, including by forking
+its repository. You can tailor the assistant to your team, add your
+organisation's own material and publish your adaptation.
 
 When sharing, credit the Futures Friction Kit, CIFS and any named
 contributors. Keep the existing notices and the licence link, and say what
 you changed.
 
+Adaptations must not present themselves as the official Futures Friction
+Kit, or use the names or logos of CIFS, DMJX or their partners in a way that
+suggests endorsement.
+
 
 What needs permission
 
-Selling the kit, the assistant instructions or an adapted version, or
+Selling the kit, the assistant's instructions or an adapted version, or
 charging for access to any of them, requires prior written permission from
 CIFS.
 
-Reports, extracts and interview material have their own terms. Copy or share
-that material only as permitted by its licence, the rights holder or the law.
+
+The graph page
 
 The graph page published with the kit is built upon Google's reference viewer
 for the Open Knowledge Format, used under the Apache License 2.0. The full
