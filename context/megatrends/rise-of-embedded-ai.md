@@ -10,6 +10,7 @@ sources:
 depends_on:
   - /canon/concepts/second-brains.md
   - /canon/concepts/megatrends.md
+stale_after: 2030-01-01T00:00:00Z
 ---
 
 # The rise of embedded AI

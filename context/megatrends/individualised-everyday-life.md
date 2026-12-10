@@ -9,6 +9,7 @@ sources:
     resource: "CIFS (2026), Megatrends: The foundations of long-term change, chapter Individualised Everyday Life"
 depends_on:
   - /canon/concepts/megatrends.md
+stale_after: 2030-01-01T00:00:00Z
 ---
 
 # Individualised everyday life

@@ -31,14 +31,13 @@ It checks every header and rewrites `index.md`, the list the assistant reads. If
 
 ## See your files in the graph
 
-If you have the whole repository, draw the graph again so that your files appear in it:
+Only the full kit, downloaded or forked from GitHub, has the graph. There, draw it again so that your files appear in it:
 
 ```
-python3 -m pip install pyyaml
 python3 graph/graph.py
 ```
 
-The first line is needed only once. Then open `graph/graph.html` in your browser.
+Then open `graph/graph.html` in your browser. Like the index, it needs nothing but Python.
 
 ## Let the assistant do it
 

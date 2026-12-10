@@ -1,7 +1,8 @@
 """Draw the bundle with Google's OKF viewer:  python3 build/graph.py
 
 Writes graph.html beside this script (build/graph.html here, git-ignored); open it in a browser,
-online, since the page loads Cytoscape, Marked and the Jost font from a CDN. It needs PyYAML.
+online, since the page loads Cytoscape, Marked and the Jost font from a CDN. It needs nothing but
+Python: the headers are read by a small reader below, not PyYAML, which the viewer would otherwise need.
 build/release.py copies this script and the viewer into the published repository's graph/ folder,
 where the kit is the repository itself, so a person can run  python3 graph/graph.py  there after
 adding their own files to context/organisation/.
@@ -33,7 +34,51 @@ file in any view opens the viewer's detail panel as a card on the right, with th
 use_when added; Escape, the close button or a click on empty space closes it. Typing in the search
 field also lists up to eight matching files under it; choosing one opens it as a click would.
 """
-import json, os, pathlib, re, shutil, sys, tempfile, yaml
+import json, os, pathlib, re, shutil, sys, tempfile, types
+
+
+# The kit's headers use a small part of YAML: a key with a value, quoted or not, a key followed by a
+# list of values, or of entries with keys of their own (sources), and a { key: value } on one line
+# (generated). This reader takes exactly that, so neither the kit nor a person needs PyYAML; the
+# viewer's `import yaml` gets it as a stand-in. Values stay text, as the viewer wants them.
+class YAMLError(ValueError):
+    pass
+
+
+def _value(v):
+    v = v.strip()
+    if len(v) >= 2 and v[0] == v[-1] and v[0] in "\"'":
+        return v[1:-1].replace('\\"', '"') if v[0] == '"' else v[1:-1].replace("''", "'")
+    if v.startswith("{") and v.endswith("}"):
+        return {k.strip(): _value(x) for k, x in (p.split(":", 1) for p in v[1:-1].split(",") if p.strip())}
+    if v.startswith("[") and v.endswith("]"):
+        return [_value(x) for x in v[1:-1].split(",") if x.strip()]
+    return v
+
+
+def safe_load(text, Loader=None):
+    out, key, entry = {}, None, None
+    for line in text.split("\n"):
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        if m := re.match(r"^([\w-]+):(?:\s+(.*)|\s*)$", line):
+            key, entry = m.group(1), None
+            out[key] = _value(m.group(2)) if m.group(2) else []
+        elif (m := re.match(r"^\s+-\s+(.*)$", line)) and isinstance(out.get(key), list):
+            k = re.match(r"^(\w+):(?:\s+(.*)|\s*)$", m.group(1))
+            entry = {k.group(1): _value(k.group(2) or "")} if k else None
+            out[key].append(entry if k else _value(m.group(1)))
+        elif (m := re.match(r"^\s+(\w+):(?:\s+(.*)|\s*)$", line)) and entry is not None:
+            entry[m.group(1)] = _value(m.group(2) or "")
+        else:
+            raise YAMLError(f"cannot read this header line: {line!r}")
+    return out
+
+
+yaml = types.ModuleType("yaml")  # what the viewer uses of PyYAML, and no more
+yaml.YAMLError, yaml.load, yaml.safe_load = YAMLError, safe_load, safe_load
+yaml.SafeLoader = type("SafeLoader", (), {"yaml_implicit_resolvers": {}})
+sys.modules["yaml"] = yaml
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -52,6 +97,26 @@ LINE = "#E3E2E1"  # the charcoal at 15 per cent on paper, for 2D lines at rest
 PINK = "rgba(229,30,55,.3)"  # a file's links under the pointer or clicked: the soft pink of the lit lines in the website's graph
 ROUTING = ["Router", "Persona", "Index"]
 LINK = re.compile(r"\]\((/[^)\s]+\.md)\)")
+
+SITE = "https://mcp.mediafuturesfriction.com"  # where the page is served; the server also serves the preview card there, as /og.png
+BURST = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.2 -1.38 2.4 2.4"><polygon fill="#D4343F" points="-0.469,-0.883 '
+         '-0.073,-0.414 0.089,-0.634 0.179,-0.402 0.579,-0.689 0.324,-0.235 0.538,-0.217 0.441,-0.09 0.96,-0.017 0.399,0.096 '
+         '0.53,0.282 0.317,0.291 0.49,0.755 0.127,0.379 0.04,0.579 -0.084,0.432 -0.438,0.899 -0.281,0.312 -0.543,0.339 '
+         '-0.429,0.135 -0.859,0.045 -0.399,-0.096 -0.52,-0.3 -0.299,-0.309"/></svg>')  # the kit's red burst, as in release.py's LOGO
+ABOUT = "A futures-thinking assistant for innovation decisions in media organisations, drawn as a graph of its files."
+HEAD = f"""<title>Futures Friction Kit</title>
+<meta name="description" content="{ABOUT}">
+<link rel="icon" href="data:image/svg+xml,{BURST.replace('"', "'").replace('#', '%23').replace('<', '%3C').replace('>', '%3E')}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Futures Friction Kit">
+<meta property="og:title" content="Futures Friction Kit">
+<meta property="og:description" content="{ABOUT}">
+<meta property="og:url" content="{SITE}/">
+<meta property="og:image" content="{SITE}/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Futures Friction Kit: think further before you build. Developed by CIFS as part of AI Medialab Denmark, funded by the Google News Initiative.">
+<meta name="twitter:card" content="summary_large_image">"""
 
 FONT = """<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -782,7 +847,10 @@ def main():
         for f in copy.rglob("*.md"):
             text = f.read_text(encoding="utf-8")
             m = FM.match(text)
-            fm = (yaml.safe_load(m.group(1)) or {}) if m else {}
+            try:
+                fm = (yaml.safe_load(m.group(1)) or {}) if m else {}
+            except YAMLError as e:
+                sys.exit(f"{f.relative_to(copy)}: {e}; see context/organisation/README.md for the header")
             if fm.get("use_when"):
                 use_when[f.relative_to(copy).with_suffix("").as_posix()] = fm["use_when"]
             deps = fm.get("depends_on")
@@ -800,7 +868,8 @@ def main():
     # anchors in the vendored template; if an upstream update moves them, fail rather than ship an unstyled page.
     # Counted in the template, because a file body may hold the same tag (the three horizons figure has its own
     # style element), and the template's head comes before the bundle data, so the first match is the anchor.
-    for anchor, patch in (("</head>", FONT), ("</style>", THEME_CSS),
+    page = page.replace("<title>OKF Bundle Viewer</title>", "", 1)  # replaced by HEAD, which names the kit
+    for anchor, patch in (("</head>", HEAD + "\n" + FONT), ("</style>", THEME_CSS),
                           ("<script>\nwindow.BUNDLE_NAME", THEME_JS.replace("__KIT__", json.dumps(kit).replace("</", "<\\/")))):
         assert template.count(anchor) == 1, f"viewer template changed: {anchor!r} not found once"
         page = page.replace(anchor, patch + anchor, 1)

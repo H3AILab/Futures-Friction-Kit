@@ -10,6 +10,7 @@ depends_on:
 sources:
   - id: ref-megatrends
     resource: "CIFS (2026), Megatrends: The foundations of long-term change, chapter Concentration of Wealth"
+stale_after: 2030-01-01T00:00:00Z
 ---
 
 # Concentration of wealth

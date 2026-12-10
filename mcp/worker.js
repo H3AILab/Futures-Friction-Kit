@@ -11,11 +11,13 @@
 // build/mcp_check.py, and with the official suite:  npx @modelcontextprotocol/conformance server --url <address>
 import DATA from "./skills.json";
 import GRAPH from "./graph.html"; // the kit drawn as a graph, shown to a browser that opens the address
+import OG from "./og.png"; // the preview card a shared link shows, named in the graph page's og:image
+import ICON from "./favicon.svg"; // the icon for the tab and for apps that list the connector
 
 const VERSION = "2026-07-28";
 const LEGACY = ["2025-11-25", "2025-06-18", "2025-03-26"]; // newest first; a legacy client asking for another gets the first
 const META = "io.modelcontextprotocol/";
-const SERVER_INFO = { name: DATA.name, version: DATA.version };
+const SERVER_INFO = { name: DATA.name, version: DATA.version, ...(DATA.icons && { icons: DATA.icons }) };
 const SERVER = { [META + "serverInfo"]: SERVER_INFO };
 const CACHE = { ttlMs: 300000, cacheScope: "public" }; // the files change only when the Worker is deployed again
 const SKILLS = new Map(DATA.skills.map((s) => [s.uri, s]));
@@ -165,6 +167,8 @@ export default {
     const url = new URL(request.url);
     // the bare address is the endpoint, and /mcp stays an alias; with a KEY set, the address itself is the secret
     const base = env.KEY ? `/${env.KEY}` : "", path = url.pathname.replace(/\/+$/, "");
+    const asset = { "/og.png": [OG, "image/png"], "/favicon.svg": [ICON, "image/svg+xml"] }[path]; // public, also with a KEY
+    if (asset && request.method === "GET") return new Response(asset[0], { headers: { "Content-Type": asset[1], "Cache-Control": "public, max-age=86400" } });
     if (path !== base && path !== `${base}/mcp`) return new Response("Not found\n", { status: 404 });
     // a browser asking for a page gets the graph; an AI tool asks for JSON or an event stream, never HTML
     if (request.method === "GET" && (request.headers.get("Accept") ?? "").includes("text/html")) {

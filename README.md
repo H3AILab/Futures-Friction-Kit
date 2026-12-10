@@ -135,9 +135,12 @@ mcp/                       the MCP server, which Cloudflare runs from this folde
 
 graph/
 ├── graph.html             the kit drawn as a graph: download it and open it in a browser
-├── graph.py               draws graph.html again, with your own files; needs PyYAML
+├── graph.py               draws graph.html again, with your own files; needs only Python
 ├── okf_viewer/            the viewer it draws with
 └── apache-licence.md      the licence of the viewer the page is built upon
+
+evals/
+└── evals.json             the tests the assistant is checked against; run them yourself
 
 assets/                    the pictures on this page
 
@@ -158,6 +161,10 @@ The graph draws the whole kit: a dot for every file and a line for every link. U
 Open the [live graph](https://mcp.mediafuturesfriction.com), or download `graph/graph.html` and open it in your browser.
 
 <br clear="right">
+
+### Test the assistant yourself
+
+`evals/evals.json` holds the tests the assistant is checked against: 54 short conversations, each with the checks a good reply must pass, such as never saying which future will arrive. The file starts with how to run them. Use them to see whether the kit works in your own AI tool, or to check your own changes before you share them.
 
 ## Add your organisation's own context
 

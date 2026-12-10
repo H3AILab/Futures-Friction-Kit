@@ -9,6 +9,7 @@ sources:
     resource: "CIFS (2026), Megatrends: The foundations of long-term change, chapter The New Face of Urbanisation"
 depends_on:
   - /canon/concepts/megatrends.md
+stale_after: 2030-01-01T00:00:00Z
 ---
 
 # The new face of urbanisation

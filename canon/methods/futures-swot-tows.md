@@ -6,7 +6,6 @@ status: stable
 use_when: "the person has a scenario in hand and needs to turn its opportunities and threats, set against today's strengths and weaknesses, into concrete strategic initiatives"
 depends_on:
   - /canon/methods/scenario-development.md
-  - /canon/methods/scenario-immersion.md
   - /canon/methods/wind-tunnelling.md
 sources:
   - id: root-porter-1985

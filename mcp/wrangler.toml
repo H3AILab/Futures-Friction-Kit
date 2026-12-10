@@ -4,5 +4,10 @@ compatibility_date = "2026-11-01"
 
 [[rules]]  # graph.html is imported as text, the page a browser gets at the address
 type = "Text"
-globs = ["**/*.html"]
+globs = ["**/*.html", "**/*.svg"]
+fallthrough = true
+
+[[rules]]  # og.png, the preview card, is imported as bytes
+type = "Data"
+globs = ["**/*.png"]
 fallthrough = true
