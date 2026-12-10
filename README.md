@@ -19,7 +19,7 @@ There are four ways to add the kit to the AI you already use. The content is the
 The best experience: your AI reads the whole kit live and opens exactly the files a question needs. It takes about two minutes to set up and needs no sign-in. This is the address:
 
 ```text
-https://futures-friction-kit.h3ailab.workers.dev/mcp
+https://mcp.mediafuturesfriction.com/
 ```
 
 </td>
@@ -155,7 +155,7 @@ The graph draws the whole kit: a dot for every file and a line for every link. U
 - **Lines** join an index to the files it lists, and a file to the files it rests on.
 - **To explore**, drag to turn, scroll to zoom, and search or filter by type. Hover over a dot to light up its links; click it to read the file.
 
-Open the [live graph](https://futures-friction-kit.h3ailab.workers.dev), or download `graph/graph.html` and open it in your browser.
+Open the [live graph](https://mcp.mediafuturesfriction.com), or download `graph/graph.html` and open it in your browser.
 
 <br clear="right">
 
