@@ -147,14 +147,20 @@ You can also put files into `organisation` yourself and ask the assistant to tak
 
 ### The full kit, in a copy of your own
 
-You build it in. The kit has a folder for this, `context/organisation`, with a short README that gives the steps.
+You build it in, in the folder `context/organisation`, whose README gives the steps.
 
-1. On this page choose **Code**, then **Download ZIP**, and unzip it. Use it in a tool that works in a folder, and have it read `AGENTS.md` first.
-2. Write one subject per file, as Markdown, with a lowercase file name joined by hyphens, such as `audiences.md`, beginning with the header below.
-3. Run `python3 context/organisation/reindex.py` to rebuild the folder's index, which the assistant reads before anything else.
-4. To see your files in the graph, run `python3 graph/graph.py` and open `graph/graph.html`. Both scripts need nothing but Python.
+1. Choose **Code**, then **Download ZIP**, on this page. Use it in a tool that works in a folder, reading `AGENTS.md` first.
+2. Write one subject per Markdown file, named like `audiences.md`, starting with the header shown below.
+3. Run `python3 context/organisation/reindex.py` to rebuild the index the assistant reads first.
+4. Run `python3 graph/graph.py` and open `graph/graph.html` to see your files in the graph. Both scripts need only Python.
 
-In a tool that works in the folder, the assistant can do steps 2 to 4 for you. This is the header of a file in `context/organisation`:
+In a tool that works in the folder, the assistant can do steps 2 to 4 for you.
+
+</td>
+</tr>
+</table>
+
+This is the header of a file in `context/organisation`:
 
 ```yaml
 ---
@@ -164,10 +170,6 @@ description: One sentence stating what is the case.
 status: stable
 ---
 ```
-
-</td>
-</tr>
-</table>
 
 Share only what your organisation allows you to put into your AI tool.
 
