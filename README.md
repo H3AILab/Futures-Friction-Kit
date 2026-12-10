@@ -6,7 +6,7 @@ Most AI tools are built to remove friction: a question goes in and an answer com
 
 ## Install
 
-There are four ways to add the kit to the AI you already use. The content is the same on every route; what differs is how your AI reaches it, and how reliably it serves the kit's intended use. Whichever you choose, the first reply should introduce itself as your Futures Friction Assistant.
+There are three ways to add the kit to the AI you already use. The content is the same on every route; what differs is how your AI reaches it, and how reliably it serves the kit's intended use. Whichever you choose, the first reply should introduce itself as your Futures Friction Assistant.
 
 ### Connector (MCP), recommended
 
@@ -32,15 +32,22 @@ Then start a new session and write "Use the Futures Friction Kit".
 
 To check that either works, ask "Can you tell me where you have this information from?" The answer should name the Futures Friction Kit. On a work account, an admin may have to add the connector for you. What they need to know: it needs no sign-in, its four tools only read (`start`, `read_index`, `read_file`, `search`), and the server's code, in the `mcp` folder on this page, stores nothing.
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### Skill, if you can't add connectors
 
 One zip, added where your AI keeps its skills. It performs much like the connector.
 
 1. Download [`futures-friction-kit-skill.zip`](installation-options/futures-friction-kit-skill.zip?raw=true).
 2. Add it as a skill. In Claude, upload the zip as a skill in the settings. In a tool that reads skills from a folder on your computer, such as Claude Code, unzip it into that folder, `.claude/skills/`.
-3. Describe a decision you face. The kit loads by itself.
+3. Start a new chat and write "Use the Futures Friction Kit". In Claude Code you can also type `/futures-friction-kit`.
 
 A one-page [setup guide](installation-options/setup-guide-skill.pdf) shows the steps.
+
+</td>
+<td width="50%" valign="top">
 
 ### Lite kit, if you're on a free plan
 
@@ -51,15 +58,9 @@ Four files you add to a project, for assistants that limit uploads. It works, bu
 3. From the folder `Upload this to your AI`, paste the text of `instructions (copy this).md` into the project's instructions, and upload `persona.md`, `canon.md` and `context.md`.
 4. Describe a decision you face.
 
-### Full kit, if you have a custom set-up
-
-Every file of the kit, for code editors, the terminal or your own tools, and the place to start if you want to adapt it.
-
-1. On this page choose **Code**, then **Download ZIP**, and unzip it. Or fork the repository.
-2. In a project, paste all the text of `AGENTS.md` into the project's instructions, since an uploaded file is only read when the assistant goes looking for it. Then upload `persona.md`, `index.md` and the folders `canon` and `context`. In a tool that works in a folder, have it read `AGENTS.md` first.
-3. Describe a decision you face.
-
-The rest of the download is for you and not for the assistant.
+</td>
+</tr>
+</table>
 
 AI tools change quickly. If a step does not match what you see, ask your AI.
 
@@ -119,20 +120,45 @@ Open the [live graph](https://mcp.mediafuturesfriction.com), or download `graph/
 
 <br clear="right">
 
-### Check your changes
-
-If you change the kit, `evals/evals.json` lets you check that it still holds to the principles it was built on: 54 short conversations, each with the checks a good reply must pass, such as never saying which future will arrive. The file starts with how to run them.
-
 ## Add your organisation's own context (beta)
 
-This is where we see the kit going, not what it was designed and tested to do: the kit was built and checked without an organisation's own material, so treat this as an experiment. The idea is that the assistant's questions become more specific once it knows what your organisation is and does today: its products and audiences, how it earns its money, the systems it depends on, and what earlier projects found.
+The assistant's questions become more specific once it knows what your organisation is and does today: its products and audiences, how it earns its money, the systems it depends on, and what earlier projects found. This beta feature helps you do that, and it is where we see the future of contextual knowledge work going; however, it is not what this kit was designed and tested to do.
 
 It does not work with the connector, the Lite kit or the skill in a chat app. There the assistant keeps nothing between conversations; it only reads what you upload or attach.
 
-It works in two set-ups:
+It works in two set-ups.
 
-- **The skill, in a tool that works in a folder**, such as Claude Code. Tell the assistant about your organisation or hand it a document, and it keeps what describes your organisation in a folder called `organisation`, next to your own work.
-- **The full kit, in a copy of your own.** Put your files in `context/organisation`, whose README gives the steps; `reindex.py` updates its index and `graph/graph.py` the graph.
+### The skill, in a tool that works in a folder
+
+The assistant keeps it, and there is nothing to set up. This works in a tool such as Claude Code, also when the folder is an Obsidian vault.
+
+1. Tell the assistant about your organisation, or hand it a document, in the middle of any conversation.
+2. It writes down what describes your organisation, with every detail you gave it, as files in a folder called `organisation`, and tells you in one line what it kept.
+3. From then on it reads that folder before anything else.
+
+The folder sits next to your own work and not inside the kit, so replacing the kit with a newer copy never touches it. Each file is marked as written by an AI, with the date, so nobody mistakes it for something a person has checked.
+
+You can also put files into `organisation` yourself and ask the assistant to take them in. `reindex.py`, which comes with the skill, keeps the folder's list and names any PDF or Word document that has not yet been written down.
+
+### The full kit, in a copy of your own
+
+You build it in. The kit has a folder for this, `context/organisation`, with a short README that gives the steps.
+
+1. On this page choose **Code**, then **Download ZIP**, and unzip it. Use it in a tool that works in a folder, and have it read `AGENTS.md` first.
+2. Write one subject per file, as Markdown, with a lowercase file name joined by hyphens, such as `audiences.md`, beginning with the header below.
+3. Run `python3 context/organisation/reindex.py` to rebuild the folder's index, which the assistant reads before anything else.
+4. To see your files in the graph, run `python3 graph/graph.py` and open `graph/graph.html`. Both scripts need nothing but Python.
+
+In a tool that works in the folder, the assistant can do steps 2 to 4 for you. This is the header of a file in `context/organisation`:
+
+```yaml
+---
+type: Context
+title: Audiences
+description: One sentence stating what is the case.
+status: stable
+---
+```
 
 Share only what your organisation allows you to put into your AI tool.
 
