@@ -140,8 +140,6 @@ The assistant keeps it, and there is nothing to set up. This works in a tool suc
 2. It writes down what describes your organisation, with every detail you gave it, as files in a folder called `organisation`, and tells you in one line what it kept.
 3. From then on it reads that folder before anything else.
 
-The folder sits next to your own work and not inside the kit, so replacing the kit with a newer copy never touches it. Each file is marked as written by an AI, with the date, so nobody mistakes it for something a person has checked.
-
 You can also put files into `organisation` yourself and ask the assistant to take them in. `reindex.py`, which comes with the skill, keeps the folder's list and names any PDF or Word document that has not yet been written down.
 
 </td>
