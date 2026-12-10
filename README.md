@@ -6,15 +6,9 @@ Most AI tools are built to remove friction: a question goes in and an answer com
 
 ## Install
 
-There are four ways to add the kit to the AI you already use. The content is the same on every route; what differs is how your AI reaches it. Whichever you choose, the first reply should introduce itself as your Futures Friction Assistant.
+There are four ways to add the kit to the AI you already use. The content is the same on every route; what differs is how your AI reaches it, and how reliably it serves the kit's intended use. Whichever you choose, the first reply should introduce itself as your Futures Friction Assistant.
 
-<table>
-<tr>
-<td colspan="2" valign="top">
-
-**Recommended**
-
-### Connector (MCP)
+### Connector (MCP), recommended
 
 The best experience: your AI reads the whole kit live and opens exactly the files a question needs. It takes about two minutes to set up and needs no sign-in. This is the address:
 
@@ -22,44 +16,23 @@ The best experience: your AI reads the whole kit live and opens exactly the file
 https://mcp.mediafuturesfriction.com/
 ```
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**In an app**
-
 1. In your AI's settings, open the connectors and add a custom connector.
 2. Paste the address. Choose no sign-in if you are asked.
 3. Start a new chat and write "Use the Futures Friction Kit".
 
-</td>
-<td width="50%" valign="top">
+### Connector in a terminal
 
-**In a terminal**
+In a coding agent, in the terminal or in your code editor, paste this request:
 
-1. Open your coding agent, in the terminal or in your code editor.
-2. Ask it to add the kit, with the address in your request: "Add the MCP server (the address) as futures-friction-kit (HTTP, no sign-in)".
-3. Start a new session and write "Use the Futures Friction Kit".
+```text
+Add the MCP server https://mcp.mediafuturesfriction.com/ as futures-friction-kit (HTTP, no sign-in)
+```
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+Then start a new session and write "Use the Futures Friction Kit".
 
-To check that it works, ask "Can you tell me where you have this information from?" The answer should name the Futures Friction Kit. On a work account, an admin may have to add the connector for you. What they need to know: it needs no sign-in, its four tools only read (`start`, `read_index`, `read_file`, `search`), and the server's code, in the `mcp` folder on this page, stores nothing.
+To check that either works, ask "Can you tell me where you have this information from?" The answer should name the Futures Friction Kit. On a work account, an admin may have to add the connector for you. What they need to know: it needs no sign-in, its four tools only read (`start`, `read_index`, `read_file`, `search`), and the server's code, in the `mcp` folder on this page, stores nothing.
 
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**If you can't add connectors**
-
-### Skill
+### Skill, if you can't add connectors
 
 One zip, added where your AI keeps its skills. It performs much like the connector.
 
@@ -69,14 +42,7 @@ One zip, added where your AI keeps its skills. It performs much like the connect
 
 A one-page [setup guide](installation-options/setup-guide-skill.pdf) shows the steps.
 
-In a tool that works in a folder on your computer, also when that folder is an Obsidian vault, this is the route on which the assistant can save what it learns about your organisation.
-
-</td>
-<td width="33%" valign="top">
-
-**If you're on a free plan**
-
-### Lite kit
+### Lite kit, if you're on a free plan
 
 Four files you add to a project, for assistants that limit uploads. It works, but it is a lighter experience than the connector.
 
@@ -85,12 +51,7 @@ Four files you add to a project, for assistants that limit uploads. It works, bu
 3. From the folder `Upload this to your AI`, paste the text of `instructions (copy this).md` into the project's instructions, and upload `persona.md`, `canon.md` and `context.md`.
 4. Describe a decision you face.
 
-</td>
-<td width="33%" valign="top">
-
-**If you have a custom set-up**
-
-### Full kit
+### Full kit, if you have a custom set-up
 
 Every file of the kit, for code editors, the terminal or your own tools, and the place to start if you want to adapt it.
 
@@ -99,10 +60,6 @@ Every file of the kit, for code editors, the terminal or your own tools, and the
 3. Describe a decision you face.
 
 The rest of the download is for you and not for the assistant.
-
-</td>
-</tr>
-</table>
 
 AI tools change quickly. If a step does not match what you see, ask your AI.
 
@@ -122,7 +79,7 @@ context/                   what the world and the sector look like
 ├── megatrends/
 ├── signals/
 ├── sector/                what media organisations told us in interviews
-└── organisation/          for your organisation's own files; its README says how
+└── organisation/          for your organisation's own files (beta); its README says how
 
 installation-options/      the same kit, packaged
 ├── futures-friction-kit-skill.zip   as a skill; also holds reindex.py, the kit's one script,
@@ -140,7 +97,7 @@ graph/
 └── apache-licence.md      the licence of the viewer the page is built upon
 
 evals/
-└── evals.json             the tests the assistant is checked against; run them yourself
+└── evals.json             tests to check that a changed kit still holds to its principles
 
 assets/                    the pictures on this page
 
@@ -162,77 +119,22 @@ Open the [live graph](https://mcp.mediafuturesfriction.com), or download `graph/
 
 <br clear="right">
 
-### Test the assistant yourself
+### Check your changes
 
-`evals/evals.json` holds the tests the assistant is checked against: 54 short conversations, each with the checks a good reply must pass, such as never saying which future will arrive. The file starts with how to run them. Use them to see whether the kit works in your own AI tool, or to check your own changes before you share them.
+If you change the kit, `evals/evals.json` lets you check that it still holds to the principles it was built on: 54 short conversations, each with the checks a good reply must pass, such as never saying which future will arrive. The file starts with how to run them.
 
-## Add your organisation's own context
+## Add your organisation's own context (beta)
 
-The kit arrives knowing futures methods and the media sector, and nothing about the organisation it is used in. Its questions become more specific once it knows what that organisation is and does today: its products and audiences, how it earns its money, the systems it depends on, and what earlier projects found. Plans and targets are a different thing. They belong in the conversation, where the assistant tests them, and not among the facts.
+This is where we see the kit going, not what it was designed and tested to do: the kit was built and checked without an organisation's own material, so treat this as an experiment. The idea is that the assistant's questions become more specific once it knows what your organisation is and does today: its products and audiences, how it earns its money, the systems it depends on, and what earlier projects found.
 
-How you add it depends on how you installed the kit.
+It does not work with the connector, the Lite kit or the skill in a chat app. There the assistant keeps nothing between conversations; it only reads what you upload or attach.
 
-<table>
-<tr>
-<td width="33%" valign="top">
+It works in two set-ups:
 
-**Skill, in a tool that works in a folder**
+- **The skill, in a tool that works in a folder**, such as Claude Code. Tell the assistant about your organisation or hand it a document, and it keeps what describes your organisation in a folder called `organisation`, next to your own work.
+- **The full kit, in a copy of your own.** Put your files in `context/organisation`, whose README gives the steps; `reindex.py` updates its index and `graph/graph.py` the graph.
 
-### The assistant keeps it
-
-There is nothing to set up.
-
-1. Tell the assistant about your organisation, or hand it a document, in the middle of any conversation.
-2. It writes down what describes your organisation, with every detail you gave it, as files in a folder called `organisation`, and tells you in one line what it kept.
-3. From then on it reads that folder before anything else.
-
-The folder sits next to your own work and not inside the kit, so replacing the kit with a newer copy never touches it. Each file is marked as written by an AI, with the date, so nobody mistakes it for something a person has checked.
-
-You can also put files into `organisation` yourself and ask the assistant to take them in. `reindex.py`, which comes with the skill, keeps the folder's list and names any PDF or Word document that has not yet been written down.
-
-</td>
-<td width="33%" valign="top">
-
-**Connector, Lite kit, or the skill in a chat app**
-
-### You bring it along
-
-1. Upload your documents to the project where you use the kit, or attach them to a conversation.
-2. Say in a sentence what they are.
-
-The assistant cannot save anything here: it knows what you have uploaded and nothing more. What you add to a project is there for every conversation in it; what you attach to one conversation ends with it.
-
-</td>
-<td width="33%" valign="top">
-
-**Full kit, in a copy of your own**
-
-### You build it in
-
-The kit has a folder for this, `context/organisation`, with a short README that gives the steps.
-
-1. Write one subject per file, as Markdown, with a lowercase file name joined by hyphens, such as `audiences.md`, beginning with the header shown below.
-2. Run `python3 context/organisation/reindex.py` to rebuild the folder's index, which the assistant reads before anything else.
-3. To see your files in the graph, run `python3 graph/graph.py` and open `graph/graph.html`.
-
-In a tool that works in the folder, the assistant can do all three for you. A fork on GitHub is public, so keep these files in a private copy.
-
-</td>
-</tr>
-</table>
-
-For a copy of your own, this is the header of a file in `context/organisation`:
-
-```yaml
----
-type: Context
-title: Audiences
-description: One sentence stating what is the case.
-status: stable
----
-```
-
-A plan, a draft, or anything you ask the assistant not to keep stays in the conversation. Share only what your organisation allows you to put into your AI tool.
+Share only what your organisation allows you to put into your AI tool.
 
 ## Licence
 
