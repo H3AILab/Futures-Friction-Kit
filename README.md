@@ -128,6 +128,10 @@ It does not work with the connector, the Lite kit or the skill in a chat app. Th
 
 It works in two set-ups.
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### The skill, in a tool that works in a folder
 
 The assistant keeps it, and there is nothing to set up. This works in a tool such as Claude Code, also when the folder is an Obsidian vault.
@@ -139,6 +143,9 @@ The assistant keeps it, and there is nothing to set up. This works in a tool suc
 The folder sits next to your own work and not inside the kit, so replacing the kit with a newer copy never touches it. Each file is marked as written by an AI, with the date, so nobody mistakes it for something a person has checked.
 
 You can also put files into `organisation` yourself and ask the assistant to take them in. `reindex.py`, which comes with the skill, keeps the folder's list and names any PDF or Word document that has not yet been written down.
+
+</td>
+<td width="50%" valign="top">
 
 ### The full kit, in a copy of your own
 
@@ -159,6 +166,10 @@ description: One sentence stating what is the case.
 status: stable
 ---
 ```
+
+</td>
+</tr>
+</table>
 
 Share only what your organisation allows you to put into your AI tool.
 
