@@ -173,6 +173,17 @@ status: stable
 
 Share only what your organisation allows you to put into your AI tool.
 
+## Privacy policy
+
+This policy covers the kit's connector, the MCP server at `https://mcp.mediafuturesfriction.com`, run by the Copenhagen Institute for Futures Studies (CIFS). Last updated 11 December 2026.
+
+- **What the server receives.** When your AI assistant uses the kit, it asks the server for the kit's own files: which index or file to read, or which words to search for. Your assistant chooses those words, and they may echo words from your question. Nothing else from your conversation reaches the server: not your messages, your documents or your account.
+- **No sign-in and no personal data.** The connector needs no account, sets no cookies and asks for no personal information.
+- **Nothing stored.** The server keeps no record of requests: it answers each one and keeps nothing. Its code is public, in the `mcp` folder of this repository.
+- **Hosting.** The server runs on Cloudflare, which processes technical connection data, such as IP addresses, to deliver and protect the service, under [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
+- **Your own material.** What you share with your AI assistant, including your organisation's own material, stays with that assistant and is governed by its provider's terms, not by this kit.
+- **Questions.** Write to [h3ailab@cifs.dk](mailto:h3ailab@cifs.dk).
+
 ## Licence
 
 Everything in the kit written by CIFS is licensed under CC BY-NC 4.0: you may use, adapt, fork and share it free of charge, with credit, as long as an adaptation does not present itself as the official kit. Selling the kit or an adapted version, or charging for access to it, requires prior written permission from CIFS. Files drawn from others' reports, essays and articles keep their authors' terms. The full terms are in `LICENCE.txt` in the kit.
